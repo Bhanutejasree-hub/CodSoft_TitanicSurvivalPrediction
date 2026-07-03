@@ -92,7 +92,7 @@ The model was evaluated using:
 These evaluation metrics help measure how accurately the model predicts passenger survival.
 
 
-## ⚠ Challenges Faced
+##  Challenges Faced
 
 During the development of this project, a few issues were encountered and resolved:
 
